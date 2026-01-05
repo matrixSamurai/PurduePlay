@@ -11,7 +11,7 @@ function App() {
   return (
     <UserProvider>
       <Router>
-        <div className="min-h-screen bg-gradient-to-br from-gray-50 to-purdue-dust">
+        <div className="min-h-screen bg-gradient-to-br from-gray-50 to-purdue-dust overflow-x-hidden">
           <Navbar />
           <Routes>
             <Route path="/" element={<Home />} />

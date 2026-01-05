@@ -39,7 +39,7 @@ export default function ActivityDetail() {
   matchScore = Math.min(100, matchScore)
 
   return (
-    <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8 animate-fade-in">
+    <div className="max-w-4xl mx-auto px-3 sm:px-4 md:px-6 lg:px-8 py-6 sm:py-8 animate-fade-in overflow-x-hidden">
       <button
         onClick={() => navigate(-1)}
         className="flex items-center space-x-2 text-gray-600 hover:text-purdue-black mb-4 sm:mb-6 transition-all hover:scale-105 group text-sm sm:text-base"

@@ -28,20 +28,20 @@ export default function Home() {
   ]
 
   return (
-    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 animate-fade-in">
+    <div className="max-w-7xl mx-auto px-3 sm:px-4 md:px-6 lg:px-8 py-6 sm:py-8 animate-fade-in overflow-x-hidden">
       {/* Hero Section */}
       <div className="text-center mb-8 sm:mb-12 animate-slide-up px-2">
         <div className="flex flex-col sm:flex-row items-center justify-center mb-4 sm:mb-6">
-          <PurdueLogo size={60} className="sm:w-16 sm:h-16 md:w-20 md:h-20 mb-3 sm:mb-0 sm:mr-4 hover:scale-110 transition-transform" />
+          <PurdueLogo size={40} className="w-10 h-10 sm:w-16 sm:h-16 md:w-20 md:h-20 mb-3 sm:mb-0 sm:mr-4 hover:scale-110 transition-transform" />
           <div className="flex flex-col sm:flex-row items-center">
             <Sparkles className="text-purdue-gold animate-pulse-slow hidden sm:block sm:mr-2" size={32} />
-            <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold bg-gradient-to-r from-purdue-gold to-purdue-rush bg-clip-text text-transparent px-2">
+            <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-bold bg-gradient-to-r from-purdue-gold to-purdue-rush bg-clip-text text-transparent px-1 sm:px-2 break-words">
               Find Your RecWell Playmates
             </h1>
             <Sparkles className="text-purdue-gold animate-pulse-slow hidden sm:block sm:ml-2" size={32} />
           </div>
         </div>
-        <p className="text-base sm:text-lg md:text-xl text-gray-600 mb-6 sm:mb-8 max-w-2xl mx-auto px-4">
+        <p className="text-sm sm:text-base md:text-lg lg:text-xl text-gray-600 mb-6 sm:mb-8 max-w-2xl mx-auto px-2 sm:px-4">
           Connect with fellow Boilermakers who share your passion for staying active. 
           Discover playmates for your favorite RecWell activities!
         </p>
@@ -84,31 +84,31 @@ export default function Home() {
               <Link
                 key={user.id}
                 to={`/activity/${user.id}`}
-                className="card hover:scale-105 transition-all duration-300 cursor-pointer group animate-slide-up"
+                className="card hover:scale-105 transition-all duration-300 cursor-pointer group animate-slide-up p-4 sm:p-6"
                 style={{ animationDelay: `${index * 0.1}s` }}
               >
-                <div className="flex items-center space-x-4 mb-4">
-                  <div className="text-4xl group-hover:scale-125 transition-transform">{user.avatar}</div>
-                  <div>
-                    <h3 className="text-xl font-bold text-purdue-black group-hover:text-purdue-rush transition-colors">{user.name}</h3>
-                    <p className="text-sm text-gray-600">{user.major} • {user.year}</p>
+                <div className="flex items-center space-x-3 sm:space-x-4 mb-3 sm:mb-4">
+                  <div className="text-3xl sm:text-4xl group-hover:scale-125 transition-transform flex-shrink-0">{user.avatar}</div>
+                  <div className="min-w-0 flex-1">
+                    <h3 className="text-lg sm:text-xl font-bold text-purdue-black group-hover:text-purdue-rush transition-colors truncate">{user.name}</h3>
+                    <p className="text-xs sm:text-sm text-gray-600 truncate">{user.major} • {user.year}</p>
                   </div>
                 </div>
-                <div className="flex flex-wrap gap-2 mb-4">
+                <div className="flex flex-wrap gap-1.5 sm:gap-2 mb-3 sm:mb-4">
                   {user.activities.slice(0, 3).map((activity) => (
                     <span
                       key={activity}
-                      className="px-3 py-1 bg-purdue-dust text-purdue-black rounded-full text-sm font-medium hover:bg-purdue-gold transition-colors"
+                      className="px-2 sm:px-3 py-1 bg-purdue-dust text-purdue-black rounded-full text-xs sm:text-sm font-medium hover:bg-purdue-gold transition-colors"
                     >
                       {activity}
                     </span>
                   ))}
                 </div>
-                <div className="flex items-center justify-between">
-                  <span className="text-sm text-gray-600">
+                <div className="flex items-center justify-between text-xs sm:text-sm">
+                  <span className="text-gray-600">
                     {user.availability.length} days/week
                   </span>
-                  <span className="px-3 py-1 bg-purdue-gold text-purdue-black rounded-full text-sm font-bold group-hover:scale-110 transition-transform">
+                  <span className="px-2 sm:px-3 py-1 bg-purdue-gold text-purdue-black rounded-full font-bold group-hover:scale-110 transition-transform">
                     {user.matchScore}% match
                   </span>
                 </div>
@@ -125,8 +125,8 @@ export default function Home() {
 
       {/* Popular Activities */}
       <div>
-        <h2 className="text-2xl sm:text-3xl font-bold mb-4 sm:mb-6 text-purdue-black px-2">Popular Activities</h2>
-        <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-3 lg:grid-cols-6 gap-3 sm:gap-4">
+        <h2 className="text-xl sm:text-2xl md:text-3xl font-bold mb-4 sm:mb-6 text-purdue-black px-2">Popular Activities</h2>
+        <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-3 lg:grid-cols-6 gap-2 sm:gap-3 md:gap-4">
           {activities.map((activity, index) => (
             <div
               key={activity.name}

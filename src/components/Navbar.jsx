@@ -16,13 +16,13 @@ export default function Navbar() {
 
   return (
     <nav className="bg-purdue-black text-white shadow-lg sticky top-0 z-50">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="max-w-7xl mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
         <div className="flex justify-between items-center h-14 sm:h-16">
-          <Link to="/" className="flex items-center space-x-2 sm:space-x-3 hover:opacity-80 transition-opacity">
-            <PurdueLogo size={28} className="sm:w-9 sm:h-9 hover:scale-110 transition-transform flex-shrink-0" />
+          <Link to="/" className="flex items-center space-x-1.5 sm:space-x-3 hover:opacity-80 transition-opacity">
+            <PurdueLogo size={20} className="w-5 h-5 sm:w-9 sm:h-9 hover:scale-110 transition-transform flex-shrink-0" />
             <div className="flex items-center space-x-1 sm:space-x-2">
-              <span className="text-lg sm:text-xl md:text-2xl font-bold text-purdue-gold">Purdue</span>
-              <span className="text-lg sm:text-xl md:text-2xl font-bold">Play</span>
+              <span className="text-base sm:text-xl md:text-2xl font-bold text-purdue-gold">Purdue</span>
+              <span className="text-base sm:text-xl md:text-2xl font-bold">Play</span>
             </div>
           </Link>
           

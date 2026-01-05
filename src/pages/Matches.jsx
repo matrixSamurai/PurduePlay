@@ -32,7 +32,7 @@ export default function Matches() {
   }, [users, currentUser])
 
   return (
-    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8 animate-fade-in">
+    <div className="max-w-7xl mx-auto px-3 sm:px-4 md:px-6 lg:px-8 py-6 sm:py-8 animate-fade-in overflow-x-hidden">
       <div className="mb-6 sm:mb-8 animate-slide-up px-2">
         <div className="flex items-center space-x-2 sm:space-x-3 mb-2">
           <Heart className="text-purdue-gold animate-pulse-slow w-6 h-6 sm:w-8 sm:h-8" size={32} />

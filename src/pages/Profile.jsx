@@ -44,7 +44,7 @@ export default function Profile() {
   }
 
   return (
-    <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8 animate-fade-in">
+    <div className="max-w-4xl mx-auto px-3 sm:px-4 md:px-6 lg:px-8 py-6 sm:py-8 animate-fade-in overflow-x-hidden">
       <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between mb-6 sm:mb-8 gap-4 animate-slide-up">
         <h1 className="text-2xl sm:text-3xl md:text-4xl font-bold text-purdue-black">Your Profile</h1>
         {!isEditing ? (
@@ -71,15 +71,15 @@ export default function Profile() {
           <div className="text-5xl sm:text-6xl hover:scale-125 transition-transform cursor-pointer flex-shrink-0">{formData.avatar || '👤'}</div>
           <div className="flex-1 w-full sm:w-auto text-center sm:text-left">
             {isEditing ? (
-              <input
-                type="text"
-                value={formData.name || ''}
-                onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                className="w-full text-xl sm:text-2xl font-bold text-purdue-black border-b-2 border-purdue-gold focus:outline-none mb-2 text-center sm:text-left"
-                placeholder="Your Name"
-              />
+                <input
+                  type="text"
+                  value={formData.name || ''}
+                  onChange={(e) => setFormData({ ...formData, name: e.target.value })}
+                  className="w-full text-lg sm:text-xl md:text-2xl font-bold text-purdue-black border-b-2 border-purdue-gold focus:outline-none mb-2 text-center sm:text-left"
+                  placeholder="Your Name"
+                />
             ) : (
-              <h2 className="text-xl sm:text-2xl font-bold text-purdue-black">{formData.name}</h2>
+              <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-purdue-black break-words">{formData.name}</h2>
             )}
             <div className="flex items-center space-x-2 text-gray-600 mt-2">
               <Mail size={16} />
@@ -88,7 +88,7 @@ export default function Profile() {
                   type="email"
                   value={formData.email || ''}
                   onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                  className="flex-1 border-b border-gray-300 focus:outline-none focus:border-purdue-gold"
+                  className="flex-1 border-b border-gray-300 focus:outline-none focus:border-purdue-gold text-sm sm:text-base min-w-0"
                   placeholder="email@purdue.edu"
                 />
               ) : (
@@ -109,7 +109,7 @@ export default function Profile() {
                 <select
                   value={formData.year || ''}
                   onChange={(e) => setFormData({ ...formData, year: e.target.value })}
-                  className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purdue-gold"
+                  className="w-full px-3 sm:px-4 py-2 text-sm sm:text-base border border-gray-300 rounded-lg focus:ring-2 focus:ring-purdue-gold"
                 >
                   <option value="">Select Year</option>
                   <option>Freshman</option>
@@ -122,7 +122,7 @@ export default function Profile() {
                   type="text"
                   value={formData.major || ''}
                   onChange={(e) => setFormData({ ...formData, major: e.target.value })}
-                  className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purdue-gold"
+                  className="w-full px-3 sm:px-4 py-2 text-sm sm:text-base border border-gray-300 rounded-lg focus:ring-2 focus:ring-purdue-gold"
                   placeholder="Your Major"
                 />
               </div>

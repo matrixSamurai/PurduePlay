@@ -8,8 +8,8 @@ export default function PurdueLogo({ size = 40, className = "" }) {
       alt="Purdue University Logo"
       width={hasSizeClasses ? undefined : size}
       height={hasSizeClasses ? undefined : size}
-      className={`object-contain flex-shrink-0 ${className}`}
-      style={hasSizeClasses ? {} : { width: size, height: size }}
+      className={`object-contain flex-shrink-0 max-w-full ${className}`}
+      style={hasSizeClasses ? { maxWidth: '100%' } : { width: size, height: size, maxWidth: '100%' }}
     />
   )
 }
